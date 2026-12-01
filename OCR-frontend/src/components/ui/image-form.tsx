@@ -13,7 +13,7 @@ type ImageFormProps = {
 export default function ImageForm({setJobID}: ImageFormProps){
 
   const docTypes = [
-    {value: "structured", label: "Struktúrált"},
+    {value: "structured", label: "Strukturált"},
     {value: "unstructured", label: "Szöveges"}
   ]
   const [docType, setDocType] = React.useState("unstructured")
@@ -39,7 +39,7 @@ export default function ImageForm({setJobID}: ImageFormProps){
     <Card className="w-full max-w-lg">
       <CardHeader>
         <CardTitle>Szövegfelismerés</CardTitle>
-        <CardDescription>A szövegfelismeréshez egy dokumentumot feltölteni, és a szöveg típusát kell kiválasztani.</CardDescription>
+        <CardDescription>A szövegfelismeréshez egy dokumentumot kell feltölteni, és a szöveg típusát kell kiválasztani.</CardDescription>
       </CardHeader>
       <CardContent>
           <div className="flex flex-col pb-3">
